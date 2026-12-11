@@ -8,16 +8,16 @@ ferro-launcher repo (dev.dbdoo.ferro); update it when the app's data practices c
 */
 
 export const metadata: Metadata = {
-  title: "Ferrofluid Launcher Privacy Policy | dbdoo.dev",
+  title: "FERROFLUID Launcher Privacy Policy | dbdoo.dev",
   description:
-    "Privacy policy for Ferrofluid Launcher on Google Play: what it reads on your phone, the weather and lyrics services it contacts, health data, permissions, storage and deletion.",
+    "Privacy policy for FERROFLUID Launcher on Google Play: what it reads on your phone, the weather and lyrics services it contacts, health data, permissions, storage and deletion.",
   alternates: {
     canonical: "/ferrofluid-launcher/privacy",
   },
   openGraph: {
-    title: "Ferrofluid Launcher Privacy Policy",
+    title: "FERROFLUID Launcher Privacy Policy",
     description:
-      "How Ferrofluid Launcher handles local data, optional access, external services, and deletion.",
+      "How FERROFLUID Launcher handles local data, optional access, external services, and deletion.",
     url: "https://dbdoo.dev/ferrofluid-launcher/privacy",
     siteName: "dbdoo.dev",
     type: "website",
@@ -41,17 +41,17 @@ const localFeatures = [
   {
     name: "Apps on your phone",
     detail:
-      "Ferrofluid Launcher reads the list of installed apps, their names and icons so it can show and open them as your home screen. Your layout, folders and tile sizes are saved on your device.",
+      "FERROFLUID Launcher reads the list of installed apps, their names and icons so it can show and open them as your home screen. Your layout, folders and tile sizes are saved on your device.",
   },
   {
     name: "Notifications and music",
     detail:
-      "If you allow notification access, Android passes Ferrofluid Launcher your active notifications and now-playing media so the Messages and Music tiles can show them. They are kept in memory for the live tiles and are never uploaded.",
+      "If you allow notification access, Android passes FERROFLUID Launcher your active notifications and now-playing media so the Messages and Music tiles can show them. They are kept in memory for the live tiles and are never uploaded.",
   },
   {
     name: "Calendar",
     detail:
-      "With calendar permission, the Calendar tile reads your upcoming events and can add an event you create from the tile. Events stay in your phone's calendar; Ferrofluid Launcher does not copy them anywhere else.",
+      "With calendar permission, the Calendar tile reads your upcoming events and can add an event you create from the tile. Events stay in your phone's calendar; FERROFLUID Launcher does not copy them anywhere else.",
   },
   {
     name: "Music wave",
@@ -109,7 +109,7 @@ export default function FerrofluidLauncherPrivacyPolicy() {
 
           <div className="mt-10">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">
-              Ferrofluid Launcher
+              FERROFLUID Launcher
             </p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight text-white">Privacy policy</h1>
             <p className="mt-4 max-w-xs text-sm leading-6 text-neutral-400">
@@ -159,7 +159,7 @@ export default function FerrofluidLauncherPrivacyPolicy() {
                 Plain-language policy
               </p>
               <p className="mt-5 max-w-2xl text-2xl font-medium leading-[1.35] tracking-tight text-white sm:text-4xl">
-                Ferrofluid Launcher is a local-first Android home screen. It has no ads, no account,
+                FERROFLUID Launcher is a local-first Android home screen. It has no ads, no account,
                 and no analytics or crash reporting. Only two things ever leave your phone: a place
                 for the weather, and the song that is playing, to fetch its lyrics.
               </p>
@@ -269,7 +269,7 @@ export default function FerrofluidLauncherPrivacyPolicy() {
                 <a href="https://shizuku.rikka.app/" target="_blank" rel="noreferrer" className={link}>
                   shizuku.rikka.app
                 </a>
-                . Ferrofluid Launcher only uses it if you install it and allow the app inside
+                . FERROFLUID Launcher only uses it if you install it and allow the app inside
                 Shizuku. Nothing read through it is recorded or sent anywhere.
               </p>
             </section>
@@ -334,7 +334,7 @@ export default function FerrofluidLauncherPrivacyPolicy() {
             <section id="security-and-changes" className="scroll-mt-8 pt-20">
               <SectionHeading number="08" title="Children, security and changes" />
               <div className="space-y-5 text-sm leading-7 text-neutral-400">
-                <p>Ferrofluid Launcher is not directed at children under 13.</p>
+                <p>FERROFLUID Launcher is not directed at children under 13.</p>
                 <p>
                   The app keeps data on your device and sends only what is described above, over
                   HTTPS. No software can guarantee absolute security, but there is no developer data
